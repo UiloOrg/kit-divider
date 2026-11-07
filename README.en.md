@@ -6,7 +6,6 @@ Separates content areas.
 
 - Category：Layout
 - Since：0.1.0
-- Docs：[divider](../../../docs/en/components/divider.md)
 
 ## Install
 
@@ -36,16 +35,16 @@ import { UDivider } from '@uilo/kit-divider';
 
 ### Props
 
-| Prop           | Type                 | Default        | Description     |
-| -------------- | -------------------- | -------------- | --------------- |
-| `orientation?` | `DividerOrientation` | `'horizontal'` | Orientation.    |
-| `text?`        | `string`             | `—`            | Center text.    |
-| `dashed?`      | `boolean`            | `false`        | Whether dashed. |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `orientation?` | `DividerOrientation` | `'horizontal'` | Orientation. |
+| `text?` | `string` | `—` | Center text. |
+| `dashed?` | `boolean` | `false` | Whether dashed. |
 
 ### Slots
 
-| Slot      | Description            |
-| --------- | ---------------------- |
+| Slot | Description |
+| --- | --- |
 | `default` | Custom center content. |
 
 ## Examples
