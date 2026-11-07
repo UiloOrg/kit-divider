@@ -1,0 +1,9 @@
+{
+  "meta.title": "Divider",
+  "meta.description": "Separates content areas.",
+  "props.orientation": "Orientation.",
+  "props.text": "Center text.",
+  "props.dashed": "Whether dashed.",
+  "slots.default": "Custom center content.",
+  "examples.BasicDemo": "Basic usage"
+}
