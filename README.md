@@ -35,16 +35,16 @@ import { UDivider } from '@uilo/kit-divider';
 
 ### 属性
 
-| 属性 | 类型 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| `orientation?` | `DividerOrientation` | `'horizontal'` | 方向。 |
-| `text?` | `string` | `—` | 中间文本。 |
-| `dashed?` | `boolean` | `false` | 是否虚线。 |
+| 属性           | 类型                 | 默认值         | 说明       |
+| -------------- | -------------------- | -------------- | ---------- |
+| `orientation?` | `DividerOrientation` | `'horizontal'` | 方向。     |
+| `text?`        | `string`             | `—`            | 中间文本。 |
+| `dashed?`      | `boolean`            | `false`        | 是否虚线。 |
 
 ### 插槽
 
-| 插槽 | 说明 |
-| --- | --- |
+| 插槽      | 说明             |
+| --------- | ---------------- |
 | `default` | 自定义中间内容。 |
 
 ## 示例
