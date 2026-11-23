@@ -10,8 +10,14 @@ describe('UDivider', () => {
     expect(wrapper.attributes('aria-orientation')).toBe('horizontal');
   });
 
-  it('渲染中间文本', () => {
+  it('渲染中间文本并启用左右线段', () => {
     const wrapper = mount(UDivider, { props: { text: '分组' } });
     expect(wrapper.text()).toContain('分组');
+    expect(wrapper.classes()).toContain('has-text');
+  });
+
+  it('无文本时使用单条线段', () => {
+    const wrapper = mount(UDivider);
+    expect(wrapper.classes()).not.toContain('has-text');
   });
 });

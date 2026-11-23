@@ -4,7 +4,7 @@ export type DividerOrientation = 'horizontal' | 'vertical';
 /** 分割线属性。 */
 export interface Props {
   /**
-   * 方向。
+   * 分割线方向：`horizontal` 为水平线，`vertical` 为垂直线。
    * @default 'horizontal'
    */
   orientation?: DividerOrientation;

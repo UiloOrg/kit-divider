@@ -1,18 +1,21 @@
 <script setup lang="ts">
+import { computed } from 'vue';
+
 import type { Props, Slots } from './divider.types';
 
-withDefaults(defineProps<Props>(), {
+const props = withDefaults(defineProps<Props>(), {
   orientation: 'horizontal',
   text: '',
   dashed: false,
 });
-defineSlots<Slots>();
+const slots = defineSlots<Slots>();
+const hasText = computed(() => Boolean(props.text || slots.default));
 </script>
 
 <template>
   <div
     class="u-divider"
-    :class="[`u-divider--${orientation}`, { 'is-dashed': dashed }]"
+    :class="[`u-divider--${orientation}`, { 'is-dashed': dashed, 'has-text': hasText }]"
     role="separator"
     :aria-orientation="orientation"
   >
@@ -23,20 +26,27 @@ defineSlots<Slots>();
 </template>
 
 <style scoped>
-.u-divider {
-  border-color: var(--uilo-color-border-default);
-}
-
 .u-divider--horizontal {
   display: flex;
   align-items: center;
   gap: var(--uilo-space-3);
   width: 100%;
   margin: var(--uilo-space-4) 0;
+}
+
+.u-divider--horizontal::before,
+.u-divider--horizontal::after {
+  content: '';
+  flex: 1;
   border-top: 1px solid var(--uilo-color-border-default);
 }
 
-.u-divider--horizontal.is-dashed {
+.u-divider--horizontal:not(.has-text)::after {
+  display: none;
+}
+
+.u-divider--horizontal.is-dashed::before,
+.u-divider--horizontal.is-dashed::after {
   border-top-style: dashed;
 }
 
