@@ -1,22 +1,22 @@
-# UDivider 分割线
+# UDivider Divider
 
-简体中文 | [English](https://github.com/UiloOrg/kit-divider/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-divider/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-分隔内容区域。
+Separates content areas.
 
-- 分类：布局
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-divider](https://github.com/UiloOrg/kit-divider)
+- Category：Layout
+- Since：0.1.0
+- Repository：[UiloOrg/kit-divider](https://github.com/UiloOrg/kit-divider)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-divider
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -25,9 +25,9 @@ import { UDivider } from '@uilo/kit-divider';
 
 <template>
   <div class="divider-basic">
-    <p>基础分割线用于划分内容区块，不携带额外文案。</p>
+    <p>A basic divider separates content blocks without extra copy.</p>
     <UDivider />
-    <p>分割线会自动继承容器宽度，并与上下内容保持间距。</p>
+    <p>The divider fills the container width and keeps spacing above and below.</p>
   </div>
 </template>
 
@@ -45,28 +45,28 @@ import { UDivider } from '@uilo/kit-divider';
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：文字、虚线与自定义内容
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Text, dashed and custom content
 
 ## API
 
-### 属性
+### Props
 
-| 属性           | 类型                 | 默认值         | 说明                                                     |
-| -------------- | -------------------- | -------------- | -------------------------------------------------------- |
-| `orientation?` | `DividerOrientation` | `'horizontal'` | 分割线方向：`horizontal` 为水平线，`vertical` 为垂直线。 |
-| `text?`        | `string`             | `—`            | 中间文本。                                               |
-| `dashed?`      | `boolean`            | `false`        | 是否虚线。                                               |
+| Prop           | Type                 | Default        | Description                                                                              |
+| -------------- | -------------------- | -------------- | ---------------------------------------------------------------------------------------- |
+| `orientation?` | `DividerOrientation` | `'horizontal'` | Divider orientation: `horizontal` for a horizontal line, `vertical` for a vertical line. |
+| `text?`        | `string`             | `—`            | Center text.                                                                             |
+| `dashed?`      | `boolean`            | `false`        | Whether dashed.                                                                          |
 
-### 插槽
+### Slots
 
-| 插槽      | 参数 | 说明             |
-| --------- | ---- | ---------------- |
-| `default` | —    | 自定义中间内容。 |
+| Slot      | Payload | Description            |
+| --------- | ------- | ---------------------- |
+| `default` | —       | Custom center content. |
 
-### 类型定义
+### Type definitions
 
 #### `DividerOrientation`
 
