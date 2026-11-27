@@ -1,5 +1,8 @@
 <script lang="ts">
-/** 分割线方向。 */
+/**
+ * 分割线方向。
+ * @en Divider orientation.
+ */
 export type DividerOrientation = 'horizontal' | 'vertical';
 
 /** 分割线属性。 */
