@@ -20,4 +20,19 @@ describe('UDivider', () => {
     const wrapper = mount(UDivider);
     expect(wrapper.classes()).not.toContain('has-text');
   });
+
+  it('支持线型、文本对齐与间距', () => {
+    const dotted = mount(UDivider, {
+      props: { variant: 'dotted', textAlign: 'start', size: 'lg' },
+    });
+    expect(dotted.classes()).toEqual(
+      expect.arrayContaining(['is-dotted', 'u-divider--align-start', 'u-divider--lg']),
+    );
+    expect(dotted.classes()).not.toContain('is-dashed');
+  });
+
+  it('variant 优先于 dashed', () => {
+    const wrapper = mount(UDivider, { props: { variant: 'solid', dashed: true } });
+    expect(wrapper.classes()).not.toContain('is-dashed');
+  });
 });

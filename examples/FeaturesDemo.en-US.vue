@@ -26,6 +26,17 @@ import { UDivider } from '@uilo/kit-divider';
     </section>
 
     <section class="demo-item">
+      <h3 class="demo-item__title">Text alignment</h3>
+      <UDivider text="Start" text-align="start" size="sm" />
+      <UDivider text="End" text-align="end" size="sm" />
+    </section>
+
+    <section class="demo-item">
+      <h3 class="demo-item__title">Dotted</h3>
+      <UDivider variant="dotted" />
+    </section>
+
+    <section class="demo-item">
       <h3 class="demo-item__title">Custom content</h3>
       <UDivider>
         <span class="divider-features__badge">New version</span>

@@ -4,7 +4,7 @@ English | [简体中文](https://github.com/UiloOrg/kit-divider/blob/main/README
 
 > Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
 
-Separates content areas.
+Separates content areas with text, line variants, alignment and spacing.
 
 - Category：Layout
 - Since：0.1.0
@@ -54,7 +54,7 @@ import { UDivider } from '@uilo/kit-divider';
 </style>
 ```
 
-### Text, dashed and custom content
+### Text, dashed, alignment and custom content
 
 ```vue
 <script setup lang="ts">
@@ -82,6 +82,17 @@ import { UDivider } from '@uilo/kit-divider';
         <UDivider orientation="vertical" dashed />
         <span>Share</span>
       </div>
+    </section>
+
+    <section class="demo-item">
+      <h3 class="demo-item__title">Text alignment</h3>
+      <UDivider text="Start" text-align="start" size="sm" />
+      <UDivider text="End" text-align="end" size="sm" />
+    </section>
+
+    <section class="demo-item">
+      <h3 class="demo-item__title">Dotted</h3>
+      <UDivider variant="dotted" />
     </section>
 
     <section class="demo-item">
@@ -137,11 +148,14 @@ import { UDivider } from '@uilo/kit-divider';
 
 ### Props
 
-| Prop           | Type                 | Default        | Description                                                                              |
-| -------------- | -------------------- | -------------- | ---------------------------------------------------------------------------------------- |
-| `orientation?` | `DividerOrientation` | `'horizontal'` | Divider orientation: `horizontal` for a horizontal line, `vertical` for a vertical line. |
-| `text?`        | `string`             | `—`            | Center text.                                                                             |
-| `dashed?`      | `boolean`            | `false`        | Whether dashed.                                                                          |
+| Prop           | Type                              | Default        | Description                                                          |
+| -------------- | --------------------------------- | -------------- | -------------------------------------------------------------------- |
+| `orientation?` | `DividerOrientation`              | `'horizontal'` | Divider orientation.                                                 |
+| `text?`        | `string`                          | `—`            | Center text.                                                         |
+| `dashed?`      | `boolean`                         | `false`        | Whether dashed.                                                      |
+| `variant?`     | `'solid' \| 'dashed' \| 'dotted'` | `—`            | Line variant: solid, dashed or dotted; takes precedence over dashed. |
+| `textAlign?`   | `'start' \| 'center' \| 'end'`    | `'center'`     | Text placement: start, center or end.                                |
+| `size?`        | `'sm' \| 'md' \| 'lg'`            | `—`            | Horizontal divider spacing.                                          |
 
 ### Slots
 

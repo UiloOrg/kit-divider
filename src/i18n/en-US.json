@@ -1,10 +1,13 @@
 {
   "meta.title": "Divider",
-  "meta.description": "Separates content areas.",
-  "props.orientation": "Divider orientation: `horizontal` for a horizontal line, `vertical` for a vertical line.",
+  "meta.description": "Separates content areas with text, line variants, alignment and spacing.",
+  "props.orientation": "Divider orientation.",
   "props.text": "Center text.",
   "props.dashed": "Whether dashed.",
+  "props.variant": "Line variant: solid, dashed or dotted; takes precedence over dashed.",
+  "props.textAlign": "Text placement: start, center or end.",
+  "props.size": "Horizontal divider spacing.",
   "slots.default": "Custom center content.",
   "examples.BasicDemo": "Basic usage",
-  "examples.FeaturesDemo": "Text, dashed and custom content"
+  "examples.FeaturesDemo": "Text, dashed, alignment and custom content"
 }

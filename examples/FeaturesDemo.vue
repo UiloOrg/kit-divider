@@ -26,6 +26,17 @@ import { UDivider } from '@uilo/kit-divider';
     </section>
 
     <section class="demo-item">
+      <h3 class="demo-item__title">文本对齐</h3>
+      <UDivider text="左对齐" text-align="start" size="sm" />
+      <UDivider text="右对齐" text-align="end" size="sm" />
+    </section>
+
+    <section class="demo-item">
+      <h3 class="demo-item__title">点状</h3>
+      <UDivider variant="dotted" />
+    </section>
+
+    <section class="demo-item">
       <h3 class="demo-item__title">自定义内容</h3>
       <UDivider>
         <span class="divider-features__badge">新版本</span>

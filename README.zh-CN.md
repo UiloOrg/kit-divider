@@ -4,7 +4,7 @@
 
 > 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
 
-分隔内容区域。
+分隔内容区域，支持文本、线型、对齐与间距。
 
 - 分类：布局
 - 起始版本：0.1.0
@@ -54,7 +54,7 @@ import { UDivider } from '@uilo/kit-divider';
 </style>
 ```
 
-### 文字、虚线与自定义内容
+### 文字、虚线、对齐与自定义内容
 
 ```vue
 <script setup lang="ts">
@@ -82,6 +82,17 @@ import { UDivider } from '@uilo/kit-divider';
         <UDivider orientation="vertical" dashed />
         <span>分享</span>
       </div>
+    </section>
+
+    <section class="demo-item">
+      <h3 class="demo-item__title">文本对齐</h3>
+      <UDivider text="左对齐" text-align="start" size="sm" />
+      <UDivider text="右对齐" text-align="end" size="sm" />
+    </section>
+
+    <section class="demo-item">
+      <h3 class="demo-item__title">点状</h3>
+      <UDivider variant="dotted" />
     </section>
 
     <section class="demo-item">
@@ -137,11 +148,14 @@ import { UDivider } from '@uilo/kit-divider';
 
 ### 属性
 
-| 属性           | 类型                 | 默认值         | 说明                                                     |
-| -------------- | -------------------- | -------------- | -------------------------------------------------------- |
-| `orientation?` | `DividerOrientation` | `'horizontal'` | 分割线方向：`horizontal` 为水平线，`vertical` 为垂直线。 |
-| `text?`        | `string`             | `—`            | 中间文本。                                               |
-| `dashed?`      | `boolean`            | `false`        | 是否虚线。                                               |
+| 属性           | 类型                              | 默认值         | 说明                                                     |
+| -------------- | --------------------------------- | -------------- | -------------------------------------------------------- |
+| `orientation?` | `DividerOrientation`              | `'horizontal'` | 分割线方向：`horizontal` 为水平线，`vertical` 为垂直线。 |
+| `text?`        | `string`                          | `—`            | 中间文本。                                               |
+| `dashed?`      | `boolean`                         | `false`        | 是否虚线。                                               |
+| `variant?`     | `'solid' \| 'dashed' \| 'dotted'` | `—`            | 线型；优先于 `dashed`。                                  |
+| `textAlign?`   | `'start' \| 'center' \| 'end'`    | `'center'`     | 文本位置。                                               |
+| `size?`        | `'sm' \| 'md' \| 'lg'`            | `—`            | 水平分割线间距。                                         |
 
 ### 插槽
 

@@ -19,6 +19,22 @@ export interface Props {
    * @default false
    */
   dashed?: boolean;
+  /**
+   * 线型；优先于 `dashed`。
+   * @en Line variant; takes precedence over `dashed`.
+   */
+  variant?: 'solid' | 'dashed' | 'dotted';
+  /**
+   * 文本位置。
+   * @default 'center'
+   * @en Text placement.
+   */
+  textAlign?: 'start' | 'center' | 'end';
+  /**
+   * 水平分割线间距。
+   * @en Horizontal divider spacing.
+   */
+  size?: 'sm' | 'md' | 'lg';
 }
 
 /** 分割线插槽。 */
@@ -35,15 +51,26 @@ const props = withDefaults(defineProps<Props>(), {
   orientation: 'horizontal',
   text: '',
   dashed: false,
+  textAlign: 'center',
 });
 const slots = defineSlots<Slots>();
 const hasText = computed(() => Boolean(props.text || slots.default));
+const lineVariant = computed(() => props.variant ?? (props.dashed ? 'dashed' : 'solid'));
 </script>
 
 <template>
   <div
     class="u-divider"
-    :class="[`u-divider--${orientation}`, { 'is-dashed': dashed, 'has-text': hasText }]"
+    :class="[
+      `u-divider--${orientation}`,
+      `u-divider--align-${textAlign}`,
+      {
+        'is-dashed': lineVariant === 'dashed',
+        'is-dotted': lineVariant === 'dotted',
+        'has-text': hasText,
+        [`u-divider--${size}`]: size,
+      },
+    ]"
     role="separator"
     :aria-orientation="orientation"
   >
@@ -78,6 +105,27 @@ const hasText = computed(() => Boolean(props.text || slots.default));
   border-top-style: dashed;
 }
 
+.u-divider--horizontal.is-dotted::before,
+.u-divider--horizontal.is-dotted::after {
+  border-top-style: dotted;
+}
+
+.u-divider--horizontal.u-divider--sm {
+  margin: var(--uilo-space-2) 0;
+}
+
+.u-divider--horizontal.u-divider--lg {
+  margin: var(--uilo-space-6) 0;
+}
+
+.u-divider--horizontal.u-divider--align-start::before {
+  flex: 0 0 5%;
+}
+
+.u-divider--horizontal.u-divider--align-end::after {
+  flex: 0 0 5%;
+}
+
 .u-divider--vertical {
   display: inline-block;
   width: 1px;
@@ -88,6 +136,10 @@ const hasText = computed(() => Boolean(props.text || slots.default));
 
 .u-divider--vertical.is-dashed {
   border-left-style: dashed;
+}
+
+.u-divider--vertical.is-dotted {
+  border-left-style: dotted;
 }
 
 .u-divider__text {

@@ -1,5 +1,13 @@
 {
   "meta.title": "分割线",
-  "meta.description": "分隔内容区域。",
-  "examples.FeaturesDemo": "文字、虚线与自定义内容"
+  "meta.description": "分隔内容区域，支持文本、线型、对齐与间距。",
+  "props.orientation": "分割线方向。",
+  "props.text": "中间文本。",
+  "props.dashed": "是否虚线。",
+  "props.variant": "线型：solid、dashed 或 dotted；优先于 dashed。",
+  "props.textAlign": "文本位置：start、center 或 end。",
+  "props.size": "水平分割线间距。",
+  "slots.default": "自定义中间内容。",
+  "examples.BasicDemo": "基础用法",
+  "examples.FeaturesDemo": "文字、虚线、对齐与自定义内容"
 }
