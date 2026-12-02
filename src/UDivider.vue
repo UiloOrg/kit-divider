@@ -45,14 +45,16 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { computed } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   orientation: 'horizontal',
   text: '',
   dashed: false,
   textAlign: 'center',
 });
+const props = useComponentProps('UDivider', rawProps);
 const slots = defineSlots<Slots>();
 const hasText = computed(() => Boolean(props.text || slots.default));
 const lineVariant = computed(() => props.variant ?? (props.dashed ? 'dashed' : 'solid'));

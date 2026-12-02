@@ -151,7 +151,7 @@ import { UDivider } from '@uilo/kit-divider';
 | 属性           | 类型                              | 默认值         | 说明                                                     |
 | -------------- | --------------------------------- | -------------- | -------------------------------------------------------- |
 | `orientation?` | `DividerOrientation`              | `'horizontal'` | 分割线方向：`horizontal` 为水平线，`vertical` 为垂直线。 |
-| `text?`        | `string`                          | `—`            | 中间文本。                                               |
+| `text?`        | `string`                          | `''`           | 中间文本。                                               |
 | `dashed?`      | `boolean`                         | `false`        | 是否虚线。                                               |
 | `variant?`     | `'solid' \| 'dashed' \| 'dotted'` | `—`            | 线型；优先于 `dashed`。                                  |
 | `textAlign?`   | `'start' \| 'center' \| 'end'`    | `'center'`     | 文本位置。                                               |

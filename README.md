@@ -151,7 +151,7 @@ import { UDivider } from '@uilo/kit-divider';
 | Prop           | Type                              | Default        | Description                                                          |
 | -------------- | --------------------------------- | -------------- | -------------------------------------------------------------------- |
 | `orientation?` | `DividerOrientation`              | `'horizontal'` | Divider orientation.                                                 |
-| `text?`        | `string`                          | `—`            | Center text.                                                         |
+| `text?`        | `string`                          | `''`           | Center text.                                                         |
 | `dashed?`      | `boolean`                         | `false`        | Whether dashed.                                                      |
 | `variant?`     | `'solid' \| 'dashed' \| 'dotted'` | `—`            | Line variant: solid, dashed or dotted; takes precedence over dashed. |
 | `textAlign?`   | `'start' \| 'center' \| 'end'`    | `'center'`     | Text placement: start, center or end.                                |
