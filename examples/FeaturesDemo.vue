@@ -55,7 +55,7 @@ import { UDivider } from '@uilo/kit-divider';
   display: flex;
   align-items: center;
   gap: var(--uilo-space-3);
-  height: 32px;
+  height: var(--uilo-size-32);
   color: var(--uilo-color-text-secondary);
   font-size: var(--uilo-font-size-13);
 }

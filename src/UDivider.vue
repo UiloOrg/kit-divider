@@ -95,7 +95,7 @@ const lineVariant = computed(() => props.variant ?? (props.dashed ? 'dashed' : '
 .u-divider--horizontal::after {
   content: '';
   flex: 1;
-  border-top: 1px solid var(--uilo-color-border-default);
+  border-top: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
 }
 
 .u-divider--horizontal:not(.has-text)::after {
@@ -130,9 +130,9 @@ const lineVariant = computed(() => props.variant ?? (props.dashed ? 'dashed' : '
 
 .u-divider--vertical {
   display: inline-block;
-  width: 1px;
+  width: var(--uilo-border-width-hairline);
   height: 1em;
-  border-left: 1px solid var(--uilo-color-border-default);
+  border-left: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
   vertical-align: middle;
 }
 
