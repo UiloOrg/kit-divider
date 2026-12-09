@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # UDivider 分割线
 
 [English](https://github.com/UiloOrg/kit-divider/blob/main/README.md) | 简体中文
@@ -114,7 +121,7 @@ import { UDivider } from '@uilo/kit-divider';
   display: flex;
   align-items: center;
   gap: var(--uilo-space-3);
-  height: 32px;
+  height: var(--uilo-size-32);
   color: var(--uilo-color-text-secondary);
   font-size: var(--uilo-font-size-13);
 }
