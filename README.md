@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-divider/blob/main/README
 
 Separates content areas with text, line variants, alignment and spacing.
 
-- Category：Layout
-- Since：0.1.0
-- Repository：[UiloOrg/kit-divider](https://github.com/UiloOrg/kit-divider)
-- Documentation：[uilo.dev/components/divider](https://uilo.dev/components/divider)
+- Category: Layout
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-divider](https://github.com/UiloOrg/kit-divider)
+- Documentation: [uiloorg.github.io/kit/components/divider](https://uiloorg.github.io/kit/components/divider)
 
 ## Install
 

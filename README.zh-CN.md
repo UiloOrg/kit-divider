@@ -16,7 +16,7 @@
 - 分类：布局
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-divider](https://github.com/UiloOrg/kit-divider)
-- 文档：[uilo.dev/zh-CN/components/divider](https://uilo.dev/zh-CN/components/divider)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/divider](https://uiloorg.github.io/kit/zh-CN/components/divider)
 
 ## 安装
 
