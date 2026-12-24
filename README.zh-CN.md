@@ -12,7 +12,6 @@
 分隔内容区域，支持文本、线型、对齐与间距。
 
 - 分类：布局
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-divider](https://github.com/UiloOrg/kit-divider)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/divider](https://uiloorg.github.io/kit/zh-CN/components/divider)
 
