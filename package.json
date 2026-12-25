@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-divider",
   "version": "1.0.0",
-  "description": "Uilo base-vue 分割线组件",
+  "description": "Divider component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
