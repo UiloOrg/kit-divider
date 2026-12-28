@@ -1,10 +1,13 @@
-## 0.2.0 (2026-12-09)
+## [1.0.1](https://github.com/UiloOrg/kit-divider/compare/v1.0.0...v1.0.1) (2026-12-28)
+
+## [1.0.0](https://github.com/UiloOrg/kit-divider/compare/bbe8e82320e3eb15d267ca08a5bf1048c4d2e0e3...v1.0.0) (2026-12-25)
 
 ### 新功能
 
 * **config:** 接入 componentsDefault 全局默认配置 ([5905c83](https://github.com/UiloOrg/kit-divider/commit/5905c83cfb5e06e83063b293771ea073c79f4bd2))
 * **divider:** support alignment, dotted and spacing ([78bfb13](https://github.com/UiloOrg/kit-divider/commit/78bfb13a92d2c4a1eeba5e5011fe21d6417f3213))
 * **layout:** 完善 divider 组件实现、示例与文档 ([daf3f14](https://github.com/UiloOrg/kit-divider/commit/daf3f14d199aa7e8acce3835971bb23af6ffaae7))
+* 接入 conventional-changelog 双语更新日志 ([db5e807](https://github.com/UiloOrg/kit-divider/commit/db5e8079dad00770b410f636fe9faf89e1a40411))
 * 独立 divider 组件仓 ([bbe8e82](https://github.com/UiloOrg/kit-divider/commit/bbe8e82320e3eb15d267ca08a5bf1048c4d2e0e3))
 
 ### 缺陷修复
